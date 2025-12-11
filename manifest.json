@@ -1,0 +1,24 @@
+{
+  "name": "McGill Big 3 Audio Tracker",
+  "short_name": "McGill Big 3",
+  "description": "Audio-guided workout timer and pain tracker for McGill Big 3 exercises",
+  "start_url": "/mcgill3.html",
+  "display": "standalone",
+  "background_color": "#f4f4f9",
+  "theme_color": "#007bff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
